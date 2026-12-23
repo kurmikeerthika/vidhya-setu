@@ -1,0 +1,3 @@
+# Offline speech. Optional: the app runs without these, voice buttons then explain what is missing.
+vosk>=0.3.45
+pyttsx3>=2.90

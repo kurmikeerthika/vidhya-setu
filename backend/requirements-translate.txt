@@ -1,0 +1,3 @@
+# Optional dedicated offline translation engine (large install: pulls in PyTorch, ~2 GB).
+# Without it, translation runs through your local Ollama model.
+argostranslate>=1.9
